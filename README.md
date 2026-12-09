@@ -8,9 +8,8 @@
 
 ## AI Skill
 
-一个管生产，三个管质检。验收流水线把结构体检和路径模拟串成一条流水线。
+一管生产，一管质检。路径模拟在执行前走查流程断链，skill 验收用统一内核跑结构体检、路径走查与报告台账。
 
 - [书籍榨干器](https://github.com/Heybinshao/book-distiller) — 通读全书榨出概念、金句、案例与行动清单，几百本可整合成手册
 - [路径模拟](https://github.com/Heybinshao/path-simulation) — 写完的流程自己先走一遍，查入口漏没漏、断链在哪
-- [Skill 结构体检](https://github.com/Heybinshao/skill-health-audit) — 发布前体检 skill 或方案：孤儿引用、断链、文档脚本不符
-- [Skill 验收流水线](https://github.com/Heybinshao/skill-acceptance) — 一句话验收 skill 或方案，编排上面两个出统一报告
+- [Skill 验收与体检](https://github.com/Heybinshao/skill-acceptance) — skill 结构体检、验收报告与整理修复的统一内核，自带纯标准库检查引擎
