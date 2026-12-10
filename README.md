@@ -2,14 +2,20 @@
 
 ## Hermes 桌面插件
 
-- [Hermes 外观插件](https://github.com/Heybinshao/hermes-appearance-hub) — 主题、字体、纸纹、窗口透明、对话开关，浮窗一键管理
-- [自定义提示词插件](https://github.com/Heybinshao/prompt-snippets) — 常用提示词存成片段，快捷键呼出来挑，多个会话各用各的
-- [增强提示词插件](https://github.com/Heybinshao/prompt-enhancer) — 输入框 ✨ 按钮：一句话草稿变完整提示词，一键还原
+- [Hermes 外观插件](https://github.com/Heybinshao/hermes-appearance-hub) — 原创主题、霞鹜文楷、纸纹、窗口透明和对话开关，收进一个浮窗随手调
+- [自定义提示词插件](https://github.com/Heybinshao/prompt-snippets) — 常用提示词存成活模板，快捷键呼出来填几个空直接发，不用到处复制粘贴
+- [增强提示词插件](https://github.com/Heybinshao/prompt-enhancer) — 口语草稿先修语音错字再整理清楚，一键还原，桌面、手机和快捷指令都能用
 
 ## AI Skill
 
-一管生产，一管质检。路径模拟在执行前走查流程断链，skill 验收用统一内核跑结构体检、路径走查与报告台账。
+一个管拆书，两个管挑毛病——流程和 Skill 写完别急着用，先让 AI 替你走一遍踩踩坑。
 
-- [书籍榨干器](https://github.com/Heybinshao/book-distiller) — 通读全书榨出概念、金句、案例与行动清单，几百本可整合成手册
-- [路径模拟](https://github.com/Heybinshao/path-simulation) — 写完的流程自己先走一遍，查入口漏没漏、断链在哪
-- [Skill 验收与体检](https://github.com/Heybinshao/skill-acceptance) — skill 结构体检、验收报告与整理修复的统一内核，自带纯标准库检查引擎
+- [书籍榨干器](https://github.com/Heybinshao/book-distiller) — 通读全书榨出概念、金句、案例与行动清单，几百本能整合成一本手册
+- [路径模拟](https://github.com/Heybinshao/path-simulation) — 写完的流程或方案让 AI 假装真实用户走一遍，提前把会卡住的地方踩出来
+- [Skill 验收与体检](https://github.com/Heybinshao/skill-acceptance) — 脚本扫断链和臃肿，AI 试跑查卡点，先出清单等你拍板再改
+
+---
+
+一个什么都折腾一下的人：装系统 · 玩 AI · 搭知识库 · 做设计。这些东西都是我自己卡点长出来的，日常在用，做完就开源。
+
+微信公众号 **「宝藏彬少」**：折腾，是为了更好用。欢迎关注交流。
